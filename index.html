@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>Um versículo para você</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8f5ec;
+      color: #222018;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+    main {
+      width: min(100% - 32px, 680px);
+      margin: 0 auto;
+      padding: 32px 0 48px;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+    .intro { font-size: 1.2rem; margin: 0 0 28px; }
+    .leitura {
+      background: #fff;
+      border: 2px solid #c7c0ae;
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .referencia {
+      color: #344d2b;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0 0 16px;
+    }
+    .versiculo { font-size: 1.75rem; line-height: 1.5; margin: 0; }
+    button {
+      display: block;
+      width: 100%;
+      min-height: 68px;
+      margin-top: 24px;
+      border: 0;
+      border-radius: 10px;
+      background: #294b27;
+      color: white;
+      cursor: pointer;
+      font: bold 1.5rem Arial, sans-serif;
+    }
+    button:focus-visible { outline: 4px solid #a96000; outline-offset: 4px; }
+    button:hover { background: #1c361b; }
+    .ajuda { font-size: 1.1rem; margin: 12px 0 0; }
+    footer { font-size: 1rem; margin-top: 36px; }
+    a { color: #294b27; }
+  </style>
+  <script src="versiculos.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Um versículo para você</h1>
+    <p class="intro">Uma palavra da Bíblia para ler com calma.</p>
+
+    <section class="leitura" aria-label="Versículo bíblico" aria-live="polite" aria-atomic="true">
+      <p class="referencia" id="referencia">Preparando a leitura...</p>
+      <p class="versiculo" id="versiculo"></p>
+    </section>
+
+    <button type="button" id="proximo">Ler mais</button>
+    <p class="ajuda">Toque no botão para ler o próximo versículo.</p>
+
+    <footer>
+      Texto: Almeida Revisada Imprensa Bíblica.
+      <a href="https://github.com/thiagobodruk/bible">Fonte dos textos</a>.
+    </footer>
+  </main>
+  <noscript>Ative o JavaScript no navegador para ler os versículos.</noscript>
+</body>
+</html>
